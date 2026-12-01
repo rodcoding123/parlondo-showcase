@@ -1,7 +1,7 @@
 # Parlondo — invite-only creator community platform
 
 > **Showcase repository.** The source code is private; this page documents what the platform does and how it is built.
-> Built by [Roderick Specter](https://github.com/rodcoding123).
+> Built by [Rodrigo Specter](https://github.com/rodcoding123).
 
 Parlondo is a private, invite-only, Reddit-style community platform for adults, with a full creator economy: subscriptions, pay-per-view posts, tips, a wallet backed by an append-only ledger, moderation tooling and age and creator verification. It was designed, built and deployed in about **five weeks**.
 
@@ -83,4 +83,4 @@ flowchart LR
 
 ---
 
-Reach me through my [GitHub profile](https://github.com/rodcoding123) or Upwork.
+New projects go through **[Outfight](https://outfight.studio)**: [outfight.studio](https://outfight.studio) · rod@outfight.studio
